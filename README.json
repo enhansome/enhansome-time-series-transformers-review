@@ -23,7 +23,7 @@
                     "open_issues": 192,
                     "owner": "zhouhaoyi",
                     "repo": "Informer2020",
-                    "stars": 6542,
+                    "stars": 6546,
                     "topics": [
                       "deep-learning",
                       "forecasting",
@@ -51,7 +51,7 @@
                     "open_issues": 61,
                     "owner": "yuqinie98",
                     "repo": "PatchTST",
-                    "stars": 2752,
+                    "stars": 2767,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:31.395Z"
@@ -72,7 +72,7 @@
                     "open_issues": 9,
                     "owner": "thuml",
                     "repo": "Autoformer",
-                    "stars": 2496,
+                    "stars": 2497,
                     "topics": [
                       "deep-learning",
                       "time-series"
@@ -96,7 +96,7 @@
                     "open_issues": 13,
                     "owner": "MAZiqing",
                     "repo": "FEDformer",
-                    "stars": 818,
+                    "stars": 819,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:31.395Z"
@@ -144,7 +144,7 @@
                     "open_issues": 29,
                     "owner": "ant-research",
                     "repo": "Pyraformer",
-                    "stars": 306,
+                    "stars": 307,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:31.395Z"
@@ -165,7 +165,7 @@
                     "open_issues": 12,
                     "owner": "mattsherar",
                     "repo": "Temporal_Fusion_Transform",
-                    "stars": 295,
+                    "stars": 294,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:31.395Z"
@@ -186,7 +186,7 @@
                     "open_issues": 18,
                     "owner": "decisionintelligence",
                     "repo": "pathformer",
-                    "stars": 271,
+                    "stars": 273,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:31.395Z"
@@ -256,7 +256,7 @@
                     "open_issues": 17,
                     "owner": "amazon-science",
                     "repo": "earth-forecasting-transformer",
-                    "stars": 478,
+                    "stars": 479,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:31.395Z"
@@ -274,10 +274,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2024-03-04T16:12:40Z",
-                    "open_issues": 13,
+                    "open_issues": 11,
                     "owner": "cunjunyu",
                     "repo": "STAR",
-                    "stars": 436,
+                    "stars": 439,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:31.395Z"
@@ -298,7 +298,7 @@
                     "open_issues": 5,
                     "owner": "yoshall",
                     "repo": "AirFormer",
-                    "stars": 166,
+                    "stars": 167,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:31.395Z"
@@ -446,7 +446,7 @@
                 "open_issues": 34,
                 "owner": "thuml",
                 "repo": "Anomaly-Transformer",
-                "stars": 1049,
+                "stars": 1050,
                 "topics": [
                   "anomaly-detection",
                   "deep-learning",
@@ -498,7 +498,7 @@
                 "open_issues": 14,
                 "owner": "zackchen-lb",
                 "repo": "GTA",
-                "stars": 159,
+                "stars": 158,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:31.395Z"
@@ -610,7 +610,7 @@
                 "open_issues": 4,
                 "owner": "sindhura97",
                 "repo": "STraTS",
-                "stars": 88,
+                "stars": 89,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:31.395Z"
@@ -690,7 +690,7 @@
             "open_issues": 3,
             "owner": "qingsongedu",
             "repo": "awesome-AI-for-time-series-papers",
-            "stars": 1636,
+            "stars": 1642,
             "topics": [
               "anomalydetection",
               "awesome",
@@ -732,7 +732,7 @@
             "open_issues": 3,
             "owner": "qingsongedu",
             "repo": "Awesome-TimeSeries-SpatioTemporal-LM-LLM",
-            "stars": 1241,
+            "stars": 1244,
             "topics": [
               "anomalydetection",
               "autoscaling",
@@ -765,7 +765,7 @@
             "open_issues": 3,
             "owner": "KimMeen",
             "repo": "Awesome-GNN4TS",
-            "stars": 866,
+            "stars": 868,
             "topics": [
               "awesome",
               "dynamic-graphs",
@@ -802,7 +802,7 @@
             "open_issues": 2,
             "owner": "WenjieDu",
             "repo": "Awesome_Imputation",
-            "stars": 428,
+            "stars": 431,
             "topics": [
               "benchmark",
               "data-mining",
@@ -841,7 +841,7 @@
             "open_issues": 0,
             "owner": "qingsongedu",
             "repo": "Awesome-SSL4TS",
-            "stars": 388,
+            "stars": 389,
             "topics": [
               "contrastive-learning",
               "deep-learning",
@@ -860,7 +860,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T12:00:08.723Z",
+    "last_updated": "2027-01-01T21:03:19.505Z",
     "original_repository_info": {
       "archived": false,
       "description": "A professionally curated list of awesome resources (paper, code, data, etc.) on transformers in time series.",
@@ -872,7 +872,7 @@
       "open_issues": 4,
       "owner": "qingsongedu",
       "repo": "time-series-transformers-review",
-      "stars": 3031,
+      "stars": 3035,
       "topics": [
         "anomalydetection",
         "awesome",
